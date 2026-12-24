@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#7c4dff"/>
+  <circle cx="256" cy="256" r="178" fill="#fff7d6"/>
+  <text x="256" y="300" text-anchor="middle" font-family="Verdana, sans-serif" font-size="190" font-weight="bold" fill="#6a1b9a">×</text>
+  <text x="386" y="132" text-anchor="middle" font-size="92">⭐</text>
+</svg>
